@@ -10,7 +10,6 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![ResNet-18](https://img.shields.io/badge/ResNet--18-Transfer%20Learning-168B89?style=flat-square)](https://arxiv.org/abs/1512.03385)
 [![Torchvision](https://img.shields.io/badge/Torchvision-Vision-44798B?style=flat-square)](https://pytorch.org/vision/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)](LICENSE)
 [![CPU CI](https://github.com/ritikyadav9818/Brain-Tumor-Detection/actions/workflows/ci.yml/badge.svg)](https://github.com/ritikyadav9818/Brain-Tumor-Detection/actions/workflows/ci.yml)
 
 [Overview](#overview) · [Demo](#demo) · [Architecture](#architecture) · [Results](#results) · [Getting started](#getting-started)
