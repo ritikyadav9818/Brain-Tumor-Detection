@@ -1,0 +1,4 @@
+# Install matched CPU torch/torchvision first (see docs/SETUP.md).
+numpy==2.3.5
+Pillow==12.3.0
+matplotlib==3.10.8

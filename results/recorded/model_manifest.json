@@ -1,0 +1,26 @@
+{
+  "note": "Checksums of locally supplied files; weights are not distributed in Git. Architecture compatibility does not establish training provenance or clinical performance.",
+  "models": [
+    {
+      "file": "best_model.pth",
+      "bytes": 16339961,
+      "sha256": "75f63c4ee1c39a702e2820ecfff020565856444884275691972c1fef7897b268",
+      "architecture": "EfficientNet-B0 compatible",
+      "outputs": 2
+    },
+    {
+      "file": "brain_tumor_model.pth",
+      "bytes": 45842075,
+      "sha256": "4734c43d470f3ab463df4cd990621e8a243e0059a6c2d912e53f7dbca42851e1",
+      "architecture": "ResNet-18 compatible",
+      "outputs": 2
+    },
+    {
+      "file": "brain_tumor_multiclass.pth",
+      "bytes": 45846885,
+      "sha256": "33889069e3e29897e453eb8d8b4187839d97f43a21d821650f56a1c548e9ef87",
+      "architecture": "ResNet-18 with modified head",
+      "outputs": 4
+    }
+  ]
+}
