@@ -91,7 +91,7 @@ Glioma recall is lowest. The matrix contains 41 tumor-labelled images predicted 
 | --- | --- |
 | [![Recorded accuracy](results/accuracy.png)](results/accuracy.png) | [![Recorded loss](results/loss.png)](results/loss.png) |
 
-The recorded curves show higher training accuracy than validation accuracy in later epochs. The earlier README reported a best validation accuracy of 95.88%, but numeric epoch logs are unavailable and the notebook has no saved outputs. That exact peak is not independently verified and is not the headline metric. The legacy 98.7% training accuracy and 0.037 final loss are not used as verified multiclass results.
+The recorded curves show higher training accuracy than validation accuracy in later epochs, suggesting potential overfitting. Numeric epoch logs and executed notebook outputs are unavailable, so historical peak accuracy and final loss values cannot be independently verified. The primary recorded performance metric is the 94.56% accuracy calculated directly from the preserved confusion matrix. See [recorded results and interpretation](docs/RESULTS.md) for further context.
 
 ### Original evaluation plots
 
